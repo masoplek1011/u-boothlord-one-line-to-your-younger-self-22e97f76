@@ -3,7 +3,7 @@ import { join } from "node:path";
 
 // One line to my younger self. Written in this build session.
 const LINE =
-  "You will forgive the friend who took your money long before you forgive yourself for trusting him with it.";
+  "At sixteen you lent Budi 500,000 rupiah and never saw it again — you will forgive him in a year and yourself in ten.";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR;
 if (!outDir) {

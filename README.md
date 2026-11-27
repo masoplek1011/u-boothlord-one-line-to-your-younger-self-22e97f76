@@ -11,7 +11,7 @@ explanation, no second line doing the work.
 
 The entry:
 
-> You will forgive the friend who took your money long before you forgive yourself for trusting him with it.
+> At sixteen you lent Budi 500,000 rupiah and never saw it again — you will forgive him in a year and yourself in ten.
 
 ## How it works
 
